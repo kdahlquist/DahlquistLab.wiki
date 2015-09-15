@@ -4,7 +4,7 @@
 
 3. On the command line, navigate to the directory that will contain your incoming clone of the repository. Create folders as usual, as needed.  (Remember, space characters require an "escape" character, so best not to have any in the names).
 
-2. Clone the repository (suggest that you make a different clone for every branch you want to work with because of point number 1 above):
+2. Clone the repository (suggest that you make a different clone for every branch you want to work with because of point number 1 above; also note that there is a special clone URL provided on the right-hand part of the GitHub site):
 
         git clone <URL of repository> <local folder name for repository>
 
