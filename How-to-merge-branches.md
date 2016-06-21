@@ -18,3 +18,13 @@ By way of the beginnings of a protocol outline, the general approach is:
         git push
 
 3. There is a possibility that you have conflicts.....that is another set of steps...
+
+### If Checking Out a Remote Branch Does Not Seem to Work...
+
+...Try this variant of the `checkout` command:
+
+        git checkout -b <branch name> --track origin/<branch name>
+
+For example:
+
+        git checkout -b statistics --track origin/statistics
