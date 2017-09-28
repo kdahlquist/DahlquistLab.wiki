@@ -16,3 +16,4 @@ Notes:
 * `jekyll build` ......one-time creation of static files
 * `jekyll build --watch` .......on-going creation of static files as you edit the dynamic sources
 * `jekyll serve` ......`jekyll build --watch` PLUS those static files are accessible to the web browser (a message in the console window will tell you the address for the static server, which can be opened in a browser.
+* When FTPing to the myweb server, don't forget to include `LMUMAIN\` as part of my username.
